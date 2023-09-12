@@ -1,1 +1,1 @@
-![](Google)Welcome to the schemastore wiki!
+Welcome to the SchemaStore wiki!
